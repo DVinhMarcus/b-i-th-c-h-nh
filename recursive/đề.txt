@@ -1,0 +1,16 @@
+1. tổng dãy số từ 1-n
+2. in dãy số 1, 1/3, 9, 1/27, 81, ....
+3. in ra hình tam giác
+*
+* *
+* * * 
+* * * * 
+4. nghịch đảo 1 mảng
+5. binary search 
+
+đệ quy cần phải tính tổng quát
+vòng lặp cần tính những gì xảy ra trong từng bước
+
+sau trường hợp dừng có làm gì nữa không
+ - nếu có thì ta lập if cho trường hợp dừng
+ - nếu không thì ta chỉ code trường hợp tổng quát
